@@ -1,0 +1,1 @@
+L'utilisation du wiki github semble ok pour le moment.
