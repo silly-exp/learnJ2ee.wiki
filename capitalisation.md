@@ -1,7 +1,7 @@
 # Documentation de capitalisation
 ## Road map
 
-- [ ] Documentation de capitalisation expérience
+- [X] Documentation de capitalisation expérience
 - [ ] Documentation utilisateur avec Jekyll
 - [ ] Compiler un code java.
 - [ ] Versionner avec Git
