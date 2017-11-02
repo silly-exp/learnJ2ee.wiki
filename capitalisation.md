@@ -2,7 +2,7 @@
 ## Road map
 
 - [X] [Documentation de la capitalisation](https://github.com/silly-exp/learnTech/wiki/Documentation-de-la-capitalisation)
-- [ ] Documentation utilisateur avec Jekyll
+- [X] Documentation utilisateur avec gitHub page (Jekyll inside)
 - [ ] Compiler un code java.
 - [ ] Versionner avec Git
 - [ ] Ecrire une appli tomcat minimale
