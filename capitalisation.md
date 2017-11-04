@@ -3,7 +3,7 @@
 
 - [X] [Documentation de la capitalisation](https://github.com/silly-exp/learnTech/wiki/Documentation-de-la-capitalisation)
 - [X] [Documentation utilisateur avec gitHub page (Jekyll inside)](https://github.com/silly-exp/learnTech/wiki/Documentation-utilisateur)
-- [ ] Compiler un code java.
+- [X] [Compiler un code java.](https://github.com/silly-exp/learnTech/wiki/compilation-java)
 - [ ] Versionner avec Git
 - [ ] Ecrire une appli tomcat minimale
 - [ ] Tester avec JUnit
