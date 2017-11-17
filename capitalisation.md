@@ -8,7 +8,7 @@
 - [ ] Ecrire une appli tomcat minimale
 - [ ] Tester avec JUnit
 - [ ] Documentation programmeur ?
-- [ ] Mavenification
+- [ ] [Mavenification](https://github.com/silly-exp/learnTech/wiki/Utilisation-de-Maven)
 - [ ] Qualimetrie avec SonarQube
 - [ ] Intégration continue avec Jenkins
 - [ ] Conteneuriser avec docker
