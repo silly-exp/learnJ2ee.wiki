@@ -11,3 +11,7 @@ Les settings maven (fichier settings.xml) ont pour vocation a recueillir la conf
 
 Les paramètres des deux fichiers sont fusionné en donnant priorité aux valeurs de la conf utilisateur.
 
+Commande pour indiquer quels fichiers de settings prendre s'ils ne sont pas dans les répertoires par défaut.
+```bash
+mvn install --settings c :\user\settings.xml --global-settings c :\global\settings.xml
+````
