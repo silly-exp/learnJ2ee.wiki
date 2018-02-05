@@ -13,7 +13,7 @@ Les paramètres des deux fichiers sont fusionné en donnant priorité aux valeur
 
 Commande pour indiquer quels fichiers de settings prendre s'ils ne sont pas dans les répertoires par défaut.
 ```bash
-mvn install --settings c :\user\settings.xml --global-settings c :\global\settings.xml
+mvn install --settings c:\user\settings.xml --global-settings c:\global\settings.xml
 ````
 
 ## Ajout d'un certificat pour accéder à un nexus privé:
