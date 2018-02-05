@@ -35,8 +35,8 @@ echo –e "changeit\nchangeit\noui" | keytool -importcert -trustcacerts -file ce
  -importcert         Importe un certificat ou une chaîne de certificat
  -trustcacerts       certificats sécurisés issus de certificats CA
  -file <filename>    nom du fichier d'entrée
- -alias <alias>                  nom d'alias de l'entr▒e ▒ traiter
- -keystore <keystore>            nom du fichier de cl▒s
+ -alias <alias>      nom d'alias de l'entrée à traiter
+ -keystore <keystore>  nom du fichier de clés
  ```
  Le echo donne les réponses au question posées par keytool en mode interractif
 
