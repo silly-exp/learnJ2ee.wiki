@@ -1,0 +1,3 @@
+SonarQube propose un hébergement gratuit pour les projets open-source.
+Il suffit de fournir l'adresse du projet git-hub et hop il fait l'analyse.
+Je pense que ça va me gagner du temps au départ. Après j'ai l'impression que le service est pas super performant parce que là j'arrive même pas à me logguer.
