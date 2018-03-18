@@ -6,7 +6,7 @@
 - [X] [Compiler un code java.](https://github.com/silly-exp/learnTech/wiki/compilation-java)
 - [X] Versionner avec Git
 - [ ] Ecrire une appli tomcat minimale
-- [ ] [Tester](https://github.com/silly-exp/learnTech/wiki/)
+- [ ] [Tester](https://github.com/silly-exp/learnTech/wiki/Tester)
 - [ ] Documentation programmeur ?
 - [ ] [Mavenification](https://github.com/silly-exp/learnTech/wiki/mvn)
 - [ ] Qualimetrie avec SonarQube
