@@ -10,5 +10,4 @@ Tous les fichiers fichier.md du répertoire docs sont traduits en fichier fichie
 
 # Autres possibilités
 
-Autre site qui me semble intéressant pour la documentation des logiciels:
-`http://readme.io`
+Autre site qui me semble intéressant pour la documentation des logiciels: https://readme.io/
